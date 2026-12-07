@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://m-abdullah.me">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=I+build+useful+things+for+the+web.;Shipping+SaaS+for+Pakistani+freelancers+%26+sellers.;AI+tools+that+cite+their+sources.;From+idea+to+live+URL+%E2%80%94+fast." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=820&lines=I+build+useful+things+for+the+web.;Shipping+SaaS+for+Pakistani+freelancers+%26+sellers.;AI+tools+that+cite+their+sources.;From+idea+to+live+URL+%E2%80%94+fast." alt="Typing intro" />
   </a>
 </p>
 
