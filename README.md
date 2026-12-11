@@ -93,7 +93,7 @@ const abdullah = {
       <h3>📈 FinDost AI</h3>
       <sub><b>AI · Fintech · Hackathon</b></sub>
       <p>Cash-flow early warnings and 30-day forecasts for Pakistani shops and households — see the crunch coming before it hits.</p>
-      <a href="https://findost-ai.vercel.app">🔗 Live</a> ·
+      <a href="https://findostai.vercel.app">🔗 Live</a> ·
       <a href="https://www.m-abdullah.me/projects/findost-ai">📖 Case study</a> ·
       <a href="https://github.com/WebDesigner786/findost-ai">💻 Code</a>
       <br/><br/>
