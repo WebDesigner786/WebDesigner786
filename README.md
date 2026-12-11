@@ -63,12 +63,10 @@ const abdullah = {
       <img src="https://img.shields.io/badge/-RAG-0a0e27?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h3>💸 Wasooli</h3>
-      <sub><b>B2B SaaS · Fintech</b></sub>
-      <p>WhatsApp-first invoicing and overdue-payment reminders for Pakistani freelancers and agencies — get paid without the awkward follow-ups.</p>
-      <a href="https://wasooli-gold.vercel.app">🔗 Live</a> ·
-      <a href="https://www.m-abdullah.me/projects/wasooli">📖 Case study</a> ·
-      <a href="https://github.com/WebDesigner786/wasooli">💻 Code</a>
+      <h3>💸 Baqaya</h3>
+      <sub><b>B2B SaaS · Fintech · In development</b></sub>
+      <p>A credit-recovery desk for Pakistani distributors: who owes what, and the WhatsApp reminder ready to send.</p>
+      <a href="https://www.m-abdullah.me/projects/baqaya">📖 Case study</a>
       <br/><br/>
       <img src="https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square" />
       <img src="https://img.shields.io/badge/-Supabase-3FCF8E?logo=supabase&logoColor=white&style=flat-square" />
