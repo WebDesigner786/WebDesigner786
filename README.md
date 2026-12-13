@@ -107,7 +107,7 @@ const abdullah = {
 
 | Project | What it does | Links |
 |---|---|---|
-| 🍔 **NUST Concordia** | Real-time food ordering for NUST's C1/C2/C3 cafés, with separate student & staff portals and payment-screenshot verification | [Live](https://nust-concordia.vercel.app) · [Case study](https://www.m-abdullah.me/projects/nust-concordia) · [Code](https://github.com/WebDesigner786/nust-concordia-app) |
+| 🍔 **NUST Concordia** | Student-built demo of real-time food ordering for NUST's C1/C2/C3 cafés, with student and staff screens and transaction-ID checks | [Live](https://nust-concordia.vercel.app) · [Case study](https://www.m-abdullah.me/projects/nust-concordia) · [Code](https://github.com/WebDesigner786/nust-concordia-app) |
 | 🎬 **HookLabs AI** | Scores video-script hooks 0–10 with Gemini, critiques them and suggests stronger rewrites | [Live](https://hooklabs-ai.vercel.app) · [Case study](https://www.m-abdullah.me/projects/hooklabs-ai) · [Code](https://github.com/WebDesigner786/hooklabs-ai) |
 | 🎓 **ThesisCraft OS** | Five-step wizard that drafts FYP proposals, SRS and SDS documents with live preview and PDF export | [Live](https://thesiscraftos.netlify.app) · [Case study](https://www.m-abdullah.me/projects/thesiscraft-os) · [Code](https://github.com/itxmeabdullah/thesisCraft) |
 | 🕹️ **Neon Gravity Dash** | Synthwave endless runner — flip gravity, dodge lasers, climb a global Firestore leaderboard | [Play](https://neongravitydash.netlify.app) · [Case study](https://www.m-abdullah.me/projects/neon-gravity-dash) · [Code](https://github.com/itxmeabdullah/neon-gravity-dash) |
@@ -169,10 +169,6 @@ const abdullah = {
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=WebDesigner786&theme=tokyonight&hide_border=true&background=0a0e27&ring=00d9ff&fire=1d4ed8&currStreakLabel=00d9ff" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WebDesigner786&bg_color=0a0e27&color=00d9ff&line=1d4ed8&point=ffffff&area=true&area_color=1d4ed8&hide_border=true&custom_title=Contribution%20graph" alt="Activity graph" width="100%" />
 </p>
 
 <p align="center">
